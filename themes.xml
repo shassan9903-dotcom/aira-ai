@@ -1,0 +1,8 @@
+<resources>
+    <style name="Theme.Aira" parent="Theme.AppCompat.NoActionBar">
+        <item name="android:windowBackground">@android:color/black</item>
+        <item name="android:statusBarColor">@android:color/black</item>
+        <item name="android:navigationBarColor">@android:color/black</item>
+    </style>
+    <string name="acc_desc">Aira aapki awaaz ki command par screen parhti hai aur buttons dabati, type karti aur scroll karti hai.</string>
+</resources>

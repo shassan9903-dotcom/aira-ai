@@ -1,0 +1,11 @@
+GITHUB PAR APK BANANE KE QADAM
+1. github.com par free account banayein > New repository > naam "aira" > Create.
+2. "uploading an existing file" dabayein. Is zip ko extract karke uske SARE files/folders drag karein
+   (app folder, build.gradle.kts, settings.gradle.kts, gradle.properties, .github folder...) > Commit changes.
+3. Agar ".github" folder upload na hua ho: Add file > Create new file > naam mein likhein  .github/workflows/build.yml
+   aur BUILD_WORKFLOW_COPY.yml ka sara text paste karke Commit karein.
+4. Actions tab kholen > "Build Aira APK" chal rahi hogi (3-6 minute). Hara tick = tayyar.
+5. Repository ke right side "Releases" mein "Aira APK" par click > neeche app-debug.apk download karein.
+   (Ya Actions > run > Artifacts > aira-apk.)
+6. APK ko phone mein kholen > "Install unknown apps" ijazat dein > Install.
+Build fail ho (laal cross) to us run ka log copy karke Claude ko bhej dein.
